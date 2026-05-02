@@ -1,0 +1,55 @@
+# Skills usage log. Hand-edited.
+# Add an entry under a skill name when you finish using it on a project.
+# Schema:
+#   <skill-name>:
+#     - project: <name>
+#       repo: <owner/name>     # optional — becomes a link
+#       date: YYYY-MM-DD       # optional
+#       notes: <one-liner>     # optional, your own commentary
+#       evidence: |            # optional, quote from .deban/ or commit log
+#         "..." [from path/to/source.md, YYYY-MM-DD]
+
+chisel: []
+
+comfyui-workflow-mutator: []
+
+deban: []
+
+eng-review: []
+
+founder-review: []
+
+mise-en-page:
+  - project: Fiore-delli-Liberi
+    date: 2026-04-07
+    notes: >
+      Interactive reader for Fiore's manuscript — Spectral / Inter typography,
+      64ch measure, tiered spacing, source-linked quotes.
+    evidence: >
+      Following the mise-en-page skill principles. Tiered spacing, pilcrow marks
+      colored, position labels in faint uppercase. Manuscript images carry the
+      visual weight. [from Fiore-delli-Liberi/.deban/roles/ux.md, 2026-04-07]
+
+  - project: gh_ancient_greece
+    date: 2026-04-09
+    notes: >
+      Inherited the Fiore design language — same typography, color palette,
+      spacing rhythm.
+    evidence: >
+      Shared design language (CSS variables, typography, color palette from the
+      Fiore reference). [from gh_ancient_greece/.deban/roles/ux.md, 2026-04-09]
+
+mobile-pwa:
+  - project: KikaCentroid
+    date: 2026-04-30
+    notes: >
+      First real PWA — service worker, install prompt, offline cache. Mobile-first
+      canvas game with achievements modal and run history.
+
+paranoid-review: []
+
+scc: []
+
+skill-creator: []
+
+typo: []

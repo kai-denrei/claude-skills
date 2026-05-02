@@ -1,0 +1,27 @@
+{
+  "name": "{{APP_NAME}}",
+  "short_name": "{{APP_SHORT}}",
+  "description": "{{APP_DESCRIPTION}}",
+  "start_url": "/?src=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "browser"],
+  "orientation": "any",
+  "background_color": "{{BG_COLOR}}",
+  "theme_color": "{{THEME_COLOR}}",
+  "dir": "ltr",
+  "lang": "{{LANG}}",
+  "categories": ["{{CATEGORY}}"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide" },
+    { "src": "/screenshots/narrow.png", "sizes": "750x1334", "type": "image/png", "form_factor": "narrow" }
+  ],
+  "shortcuts": [
+    { "name": "{{SHORTCUT_NAME}}", "url": "/{{SHORTCUT_PATH}}", "icons": [{ "src": "/icons/shortcut.png", "sizes": "192x192" }] }
+  ]
+}
