@@ -1,36 +1,35 @@
 # Shared Claude Code Skills
 
-## For kai-denrei: Setup Instructions
+## Setup
 
-1. **Accept the collaborator invite** — check GitHub notifications or email.
-
-2. **Clone the repo:**
+1. Clone the repo:
    ```bash
    cd ~/Documents/Dev
    git clone https://github.com/jelaludo/claude-skills.git
    ```
 
-3. **Install skills** — copy each skill folder into your Claude Code skills directory:
+2. Install all skills:
    ```bash
-   mkdir -p ~/.claude/skills
-   cp -r ~/Documents/Dev/claude-skills/*/ ~/.claude/skills/
+   cd ~/Documents/Dev/claude-skills && ./install.sh
    ```
 
-4. **Verify** — restart Claude Code and check that skills appear. You can test with `/scc` or `/eng-review`.
+3. Start a new Claude Code session. Verify with `/scc` or `/eng-review`.
+
+The install script auto-detects `CLAUDE_CONFIG_DIR` (e.g., `~/.claude-kainode/` on kainode, `~/.claude/` elsewhere). Only directories containing a `SKILL.md` are installed.
 
 ## Updating
 
-Pull new skills anytime:
 ```bash
-cd ~/Documents/Dev/claude-skills && git pull
-cp -r ./*/ ~/.claude/skills/
+cd ~/Documents/Dev/claude-skills && git pull && ./install.sh
 ```
 
-## Contributing
+## Adding a New Skill
 
-Add or improve skills, then push:
-```bash
-cp -r ~/.claude/skills/your-new-skill ~/Documents/Dev/claude-skills/
-cd ~/Documents/Dev/claude-skills
-git add . && git commit -m "Add your-new-skill" && git push
-```
+1. Create `your-skill/SKILL.md` with YAML frontmatter (`name`, `description`).
+2. Run `./install.sh` to install locally.
+3. Push:
+   ```bash
+   git checkout -b add-your-skill
+   git add your-skill/ && git commit -m "Add your-skill"
+   git push -u origin add-your-skill
+   ```
