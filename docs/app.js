@@ -2,7 +2,7 @@
 // On GitHub Pages, SKILL.md is fetched from raw.githubusercontent.com (main branch).
 // Locally (any other host), uses relative paths to sibling skill directories.
 
-const GH_OWNER = 'jelaludo';
+const GH_OWNER = 'kai-denrei';
 const GH_REPO = 'claude-skills';
 const GH_BRANCH = 'main';
 
